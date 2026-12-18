@@ -252,7 +252,7 @@
 
     <div class="row">
       <label for="valA">שעות התחלה / צבירה</label>
-      <input type="text" id="valA" value="103.37" placeholder="לדוגמה: 103.37" />
+      <input type="text" id="valA" value="0" placeholder="לדוגמה: 103.37" />
     </div>
 
     <div class="ops">
@@ -262,7 +262,7 @@
 
     <div class="row">
       <label for="valB">שעות להורדה / הוספה</label>
-      <input type="text" id="valB" value="2.44" placeholder="לדוגמה: 2.44" />
+      <input type="text" id="valB" value="0" placeholder="לדוגמה: 2.44" />
     </div>
 
     <button type="button" class="calc-btn" onclick="calculate(true)">חשב</button>
@@ -270,8 +270,8 @@
 
     <div class="result-box">
       <div class="result-label">תוצאה (שעות : דקות)</div>
-      <div class="result-value" id="resMain">100:53</div>
-      <div class="result-sub" id="resSub">כתיב תלוש: 100.53 | עשרוני: 100.88</div>
+      <div class="result-value" id="resMain">0:00</div>
+      <div class="result-sub" id="resSub">כתיב תלוש: 0.00 | עשרוני: 0.00</div>
       <div class="actions">
         <button type="button" class="sub-btn" id="copyBtn" onclick="copyResult()">העתק תוצאה</button>
         <button type="button" class="sub-btn" onclick="useAsFirst()">העבר לשורה הראשונה</button>
@@ -289,8 +289,8 @@
 
   <script>
     let currentOp = '-';
-    let lastFormatted = '100:53';
-    let lastDot = '100.53';
+    let lastFormatted = '0:00';
+    let lastDot = '0.00';
     const STORAGE_KEY = 'shahar_base60_history_v1';
 
     function setOp(op) {
