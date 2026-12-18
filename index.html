@@ -6,16 +6,18 @@
   <title>מחשבון שעות - בסיס 60 | שחר טל</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --input-bg: #0b1120;
-      --border: #334155;
+      --bg: #090d1a;
+      --card: #121a31;
+      --input-bg: #080c18;
+      --border: #28365c;
       --text: #f8fafc;
       --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-hover: #0ea5e9;
-      --success: #22c55e;
-      --danger: #ef4444;
+      --cyan: #22d3ee;
+      --violet: #a78bfa;
+      --emerald: #34d399;
+      --amber: #fbbf24;
+      --rose: #fb7185;
+      --danger: #f43f5e;
     }
 
     * {
@@ -26,7 +28,11 @@
     }
 
     body {
-      background: var(--bg);
+      background:
+        radial-gradient(circle at 15% 15%, rgba(34, 211, 238, 0.14), transparent 42%),
+        radial-gradient(circle at 85% 20%, rgba(167, 139, 250, 0.16), transparent 45%),
+        radial-gradient(circle at 50% 90%, rgba(52, 211, 153, 0.1), transparent 45%),
+        var(--bg);
       color: var(--text);
       min-height: 100vh;
       display: flex;
@@ -38,28 +44,36 @@
     .container {
       width: 100%;
       max-width: 460px;
-      background: var(--card);
+      background: linear-gradient(180deg, rgba(24, 35, 65, 0.95) 0%, var(--card) 100%);
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 18px;
       padding: 24px;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+      box-shadow:
+        0 24px 50px rgba(0, 0, 0, 0.55),
+        0 0 0 1px rgba(34, 211, 238, 0.08);
     }
 
     header {
       text-align: center;
       margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.14);
     }
 
     header h1 {
-      font-size: 1.4rem;
-      font-weight: 700;
-      color: var(--text);
+      font-size: 1.45rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, var(--cyan), var(--violet), var(--emerald));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
 
     header p {
       font-size: 0.85rem;
-      color: var(--muted);
-      margin-top: 4px;
+      color: var(--amber);
+      margin-top: 6px;
+      font-weight: 500;
     }
 
     .row {
@@ -85,11 +99,12 @@
       text-align: center;
       direction: ltr;
       outline: none;
-      transition: border-color 0.2s;
+      transition: border-color 0.2s, box-shadow 0.2s;
     }
 
     input[type="text"]:focus {
-      border-color: var(--accent);
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.18);
     }
 
     .ops {
@@ -106,15 +121,27 @@
       background: var(--input-bg);
       color: var(--text);
       font-size: 1.1rem;
-      font-weight: 600;
+      font-weight: 700;
       cursor: pointer;
       transition: all 0.2s;
     }
 
-    .op-btn.active {
-      background: var(--accent);
-      color: #0b1120;
-      border-color: var(--accent);
+    .op-btn:hover {
+      border-color: var(--violet);
+    }
+
+    #opSub.active {
+      background: linear-gradient(135deg, #fb7185, #f43f5e);
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 6px 18px rgba(244, 63, 94, 0.28);
+    }
+
+    #opAdd.active {
+      background: linear-gradient(135deg, #34d399, #10b981);
+      color: #062016;
+      border-color: transparent;
+      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.28);
     }
 
     .calc-btn {
@@ -122,37 +149,49 @@
       padding: 12px;
       border: none;
       border-radius: 10px;
-      background: var(--accent);
-      color: #0b1120;
-      font-size: 1.05rem;
-      font-weight: 700;
+      background: linear-gradient(90deg, var(--cyan), var(--violet));
+      color: #070b14;
+      font-size: 1.08rem;
+      font-weight: 800;
       cursor: pointer;
       margin-top: 6px;
-      transition: background 0.2s;
+      transition: transform 0.15s, filter 0.2s;
+      box-shadow: 0 8px 22px rgba(99, 102, 241, 0.3);
     }
 
     .calc-btn:hover {
-      background: var(--accent-hover);
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .calc-btn:active {
+      transform: translateY(0);
     }
 
     .result-box {
       margin-top: 20px;
-      background: var(--input-bg);
-      border: 1px solid var(--border);
-      border-radius: 12px;
+      background: linear-gradient(145deg, rgba(8, 12, 24, 0.95), rgba(22, 33, 62, 0.9));
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      border-radius: 14px;
       padding: 16px;
       text-align: center;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
     }
 
     .result-label {
       font-size: 0.8rem;
-      color: var(--muted);
+      color: var(--violet);
+      font-weight: 600;
+      letter-spacing: 0.5px;
     }
 
     .result-value {
-      font-size: 2.2rem;
+      font-size: 2.25rem;
       font-weight: 800;
-      color: var(--accent);
+      background: linear-gradient(90deg, var(--emerald), var(--cyan));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
       margin: 6px 0;
       direction: ltr;
     }
@@ -176,12 +215,14 @@
       background: var(--card);
       color: var(--text);
       font-size: 0.85rem;
+      font-weight: 500;
       cursor: pointer;
-      transition: border-color 0.2s;
+      transition: border-color 0.2s, background 0.2s;
     }
 
     .sub-btn:hover {
-      border-color: var(--accent);
+      border-color: var(--cyan);
+      background: rgba(34, 211, 238, 0.08);
     }
 
     .error {
@@ -207,15 +248,21 @@
 
     .history-header span {
       font-size: 0.85rem;
-      color: var(--muted);
+      color: var(--violet);
+      font-weight: 600;
     }
 
     .clear-btn {
       background: none;
       border: none;
-      color: var(--danger);
+      color: var(--rose);
       font-size: 0.8rem;
+      font-weight: 600;
       cursor: pointer;
+    }
+
+    .clear-btn:hover {
+      text-decoration: underline;
     }
 
     .history-list {
@@ -239,7 +286,7 @@
     }
 
     .history-item strong {
-      color: var(--accent);
+      color: var(--emerald);
     }
   </style>
 </head>
@@ -247,7 +294,7 @@
   <div class="container">
     <header>
       <h1>מחשבון שעות - בסיס 60</h1>
-      <p>שחר טל © כל הזכויות שמורות</p>
+      <p>כל הזכויות שמורות לשחר טל ©</p>
     </header>
 
     <div class="row">
@@ -271,6 +318,7 @@
     <div class="result-box">
       <div class="result-label">תוצאה (HH:MM)</div>
       <div class="result-value" id="resMain">0:00</div>
+      <div class="result-sub" id="resSub"></div>
       <div class="actions">
         <button type="button" class="sub-btn" id="copyBtn" onclick="copyResult()">העתק תוצאה</button>
         <button type="button" class="sub-btn" onclick="useAsFirst()">העבר לשורה הראשונה</button>
@@ -354,7 +402,10 @@
       lastDot = fmtR.dot;
 
       document.getElementById('resMain').textContent = fmtR.colon;
-      document.getElementById('resSub').textContent = `כתיב תלוש: ${fmtR.dot} | עשרוני: ${fmtR.dec}`;
+      const subEl = document.getElementById('resSub');
+      if (subEl) {
+        subEl.textContent = `כתיב תלוש: ${fmtR.dot} | עשרוני: ${fmtR.dec}`;
+      }
 
       if (saveToHistory) {
         addHistory(`${fmtA.colon} ${currentOp} ${fmtB.colon}`, fmtR.colon);
