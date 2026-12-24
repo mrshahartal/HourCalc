@@ -39,7 +39,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 16px;
+      padding: 10px;
     }
 
     .container {
@@ -47,22 +47,22 @@
       max-width: 460px;
       background: linear-gradient(180deg, rgba(24, 35, 65, 0.95) 0%, var(--card) 100%);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 24px;
+      border-radius: 16px;
+      padding: 14px 16px;
       box-shadow:
-        0 24px 50px rgba(0, 0, 0, 0.55),
+        0 20px 40px rgba(0, 0, 0, 0.55),
         0 0 0 1px rgba(34, 211, 238, 0.08);
     }
 
     header {
       text-align: center;
-      margin-bottom: 20px;
-      padding-bottom: 14px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
       border-bottom: 1px solid rgba(148, 163, 184, 0.14);
     }
 
     header h1 {
-      font-size: 1.45rem;
+      font-size: 1.25rem;
       font-weight: 800;
       background: linear-gradient(90deg, var(--cyan), var(--violet), var(--emerald));
       -webkit-background-clip: text;
@@ -71,21 +71,21 @@
     }
 
     header p {
-      font-size: 0.85rem;
+      font-size: 0.78rem;
       color: var(--amber);
-      margin-top: 6px;
+      margin-top: 2px;
       font-weight: 500;
     }
 
     .row {
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      margin-bottom: 14px;
+      gap: 4px;
+      margin-bottom: 8px;
     }
 
     label {
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       color: var(--muted);
     }
 
@@ -93,9 +93,9 @@
       width: 100%;
       background: var(--input-bg);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 12px 14px;
-      font-size: 1.2rem;
+      border-radius: 9px;
+      padding: 8px 12px;
+      font-size: 1.1rem;
       color: var(--text);
       text-align: center;
       direction: ltr;
@@ -111,17 +111,17 @@
     .ops {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin: 14px 0;
+      gap: 8px;
+      margin: 8px 0;
     }
 
     .op-btn {
-      padding: 10px;
-      border-radius: 10px;
+      padding: 7px;
+      border-radius: 9px;
       border: 1px solid var(--border);
       background: var(--input-bg);
       color: var(--text);
-      font-size: 1.1rem;
+      font-size: 1rem;
       font-weight: 700;
       cursor: pointer;
       transition: all 0.2s;
@@ -135,29 +135,29 @@
       background: linear-gradient(135deg, #fb7185, #f43f5e);
       color: #ffffff;
       border-color: transparent;
-      box-shadow: 0 6px 18px rgba(244, 63, 94, 0.28);
+      box-shadow: 0 4px 14px rgba(244, 63, 94, 0.28);
     }
 
     #opAdd.active {
       background: linear-gradient(135deg, #34d399, #10b981);
       color: #062016;
       border-color: transparent;
-      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.28);
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.28);
     }
 
     .calc-btn {
       width: 100%;
-      padding: 12px;
+      padding: 9px;
       border: none;
-      border-radius: 10px;
+      border-radius: 9px;
       background: linear-gradient(90deg, var(--cyan), var(--violet));
       color: #070b14;
-      font-size: 1.08rem;
+      font-size: 1rem;
       font-weight: 800;
       cursor: pointer;
-      margin-top: 6px;
+      margin-top: 2px;
       transition: transform 0.15s, filter 0.2s;
-      box-shadow: 0 8px 22px rgba(99, 102, 241, 0.3);
+      box-shadow: 0 6px 18px rgba(99, 102, 241, 0.3);
     }
 
     .calc-btn:hover {
@@ -170,52 +170,52 @@
     }
 
     .result-box {
-      margin-top: 20px;
+      margin-top: 10px;
       background: linear-gradient(145deg, rgba(8, 12, 24, 0.95), rgba(22, 33, 62, 0.9));
       border: 1px solid rgba(52, 211, 153, 0.35);
-      border-radius: 14px;
-      padding: 16px;
+      border-radius: 12px;
+      padding: 10px 12px;
       text-align: center;
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
     }
 
     .result-label {
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       color: var(--violet);
       font-weight: 600;
       letter-spacing: 0.5px;
     }
 
     .result-value {
-      font-size: 2.25rem;
+      font-size: 1.9rem;
       font-weight: 800;
       background: linear-gradient(90deg, var(--emerald), var(--cyan));
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
-      margin: 6px 0;
+      margin: 2px 0;
       direction: ltr;
     }
 
     .result-sub {
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       color: var(--muted);
     }
 
     .actions {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      margin-top: 12px;
+      gap: 6px;
+      margin-top: 8px;
     }
 
     .sub-btn {
-      padding: 8px;
+      padding: 6px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--card);
       color: var(--text);
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       font-weight: 500;
       cursor: pointer;
       transition: border-color 0.2s, background 0.2s;
@@ -228,27 +228,27 @@
 
     .error {
       color: var(--danger);
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       text-align: center;
-      margin-top: 8px;
-      min-height: 18px;
+      margin-top: 4px;
+      min-height: 14px;
     }
 
     .history {
-      margin-top: 20px;
+      margin-top: 10px;
       border-top: 1px solid var(--border);
-      padding-top: 14px;
+      padding-top: 8px;
     }
 
     .history-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 10px;
+      margin-bottom: 6px;
     }
 
     .history-header span {
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       color: var(--violet);
       font-weight: 600;
     }
@@ -257,7 +257,7 @@
       background: none;
       border: none;
       color: var(--rose);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
       cursor: pointer;
     }
@@ -270,17 +270,17 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      max-height: 160px;
+      gap: 4px;
+      max-height: 110px;
       overflow-y: auto;
     }
 
     .history-item {
       background: var(--input-bg);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 12px;
-      font-size: 0.88rem;
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 0.82rem;
       display: flex;
       justify-content: space-between;
       direction: ltr;
@@ -414,12 +414,17 @@
     }
 
     function copyResult() {
-      navigator.clipboard.writeText(lastFormatted).then(() => {
-        const btn = document.getElementById('copyBtn');
-        const old = btn.textContent;
-        btn.textContent = 'הועתק!';
-        setTimeout(() => (btn.textContent = old), 1200);
-      });
+      const tempInput = document.createElement('textarea');
+      tempInput.value = lastFormatted;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const btn = document.getElementById('copyBtn');
+      const old = btn.textContent;
+      btn.textContent = 'הועתק!';
+      setTimeout(() => (btn.textContent = old), 1200);
     }
 
     function useAsFirst() {
