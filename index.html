@@ -576,12 +576,12 @@
           },
           (error) => {
             console.error('Firestore listener error:', error);
-            setSyncStatus('error', `שגיאת DB: ${error.code || error.message}`);
+            setSyncStatus('', 'מצב לא מקוון (נשמר במכשיר)');
           }
         );
       } catch (err) {
         console.error('Firebase init error:', err);
-        setSyncStatus('error', `שגיאת חיבור: ${err.code || err.message}`);
+        setSyncStatus('', 'מצב לא מקוון (נשמר במכשיר)');
       }
     }
 
